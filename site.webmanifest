@@ -1,7 +1,7 @@
 {
   "name": "Ian Relecker",
   "short_name": "Relecker",
-  "description": "Systems, security, and the tools I wish existed.",
+  "description": "Ian Relecker’s personal site. Small apps, local AI, and Microsoft 365 client work.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0b0a09",

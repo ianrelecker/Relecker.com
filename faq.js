@@ -1,10 +1,23 @@
 window.IAN_FAQ = (function () {
   const extra = {
+    consulting: {
+      lines: [
+        "My Microsoft 365 work centers on Entra ID, Conditional Access, identity incident response, data protection, and tenant reporting with Microsoft Graph.",
+        "On client engagements I assess the existing environment, stage policy or automation changes, and document how to operate them."
+      ],
+      link: { href: "/systems", text: "See client work" }
+    },
     who: {
       lines: [
-        "Ian Relecker. Systems administrator in Los Angeles.",
-        "I keep endpoint fleets honest and build the tools I wish existed."
+        "Ian Relecker. Computer person in Los Angeles.",
+        "I build small apps and tinker with local AI. My day job is systems administration and Microsoft 365 client work."
       ]
+    },
+    reflectime: {
+      lines: [
+        "Reflectime started as my computer science senior project. It's a journal for iPhone, iPad, and Mac, built with SwiftUI. It can sync through your iCloud account."
+      ],
+      link: { href: "https://github.com/ianrelecker/Reflectime-iOS-App", text: "See Reflectime on GitHub" }
     },
     name: {
       lines: [
@@ -18,22 +31,22 @@ window.IAN_FAQ = (function () {
     },
     title: {
       lines: [
-        "Systems administrator. Endpoint fleets, security operations, and the unglamorous glue.",
-        "The tagline I actually use is computer person."
+        "My current title is Systems Administrator at KSP Systems.",
+        "My focus is Microsoft 365 consulting and hands-on implementation."
       ]
     },
     employer: {
       lines: [
         "KSP Systems, since February 2024. Studio City.",
-        "It's MSP work — roughly twenty client environments, not one internal fleet."
+        "KSP is a managed service provider. I work across roughly 20 client environments."
       ]
     },
     clients: {
       lines: [
-        "Roughly twenty client fleets. Windows and macOS. Each one arrives with its own history.",
-        "The work is making all of that behave the same way."
+        "I support roughly 20 client environments at KSP Systems.",
+        "That includes environments with different identity configurations, controls, and deployment options."
       ],
-      link: { href: "/systems", text: "The long answer" }
+      link: { href: "/systems", text: "Read the client case notes" }
     },
     geek: {
       lines: [
@@ -83,11 +96,6 @@ window.IAN_FAQ = (function () {
     linkedin: {
       lines: [
         "linkedin.com/in/ian-relecker — the professional version. This site is the one I actually wrote."
-      ]
-    },
-    twitter: {
-      lines: [
-        "X is @ianrelecker."
       ]
     },
     resume: {
@@ -157,8 +165,7 @@ window.IAN_FAQ = (function () {
     },
     collab: {
       lines: [
-        "If it's a fleet, a tenant, a local-model problem, or something that should stay on-device — email ianrelecker@gmail.com.",
-        "If it's 'can you fix my laptop this weekend,' that's a no."
+        "For Microsoft 365 consulting opportunities or client delivery work, email ianrelecker@gmail.com."
       ]
     },
     hours: {
@@ -191,30 +198,30 @@ window.IAN_FAQ = (function () {
     },
     browsing: {
       lines: [
-        "Poke around. Ask about the fleets, the AI setup, or a bad day. Or pick a chip."
+        "Ask about the apps, local AI, or the Microsoft 365 work."
       ]
     },
     recruiter: {
       lines: [
-        "Resume is at relecker.com/resume. Email is ianrelecker@gmail.com. That's the whole funnel."
+        "I'm interested in Microsoft 365 consulting roles with hands-on client delivery. You can reach me at ianrelecker@gmail.com."
       ],
       link: { href: "/resume", text: "Read the resume" }
     },
     whattoask: {
       lines: [
-        "Ask about a bad day, how twenty fleets don't catch fire, or the local AI setup. Those are the true ones."
+        "Ask about Dioxide AI, Reflectime, or the Microsoft 365 work I do with clients."
       ]
     },
     mspwhat: {
       lines: [
         "Managed service provider. We run IT for other companies so they don't have to staff the whole stack.",
-        "My slice is endpoints and the security around them — roughly twenty of those companies."
+        "I work across roughly 20 client environments, including identity and security work, policy deployments, and reporting."
       ]
     },
     team: {
       lines: [
-        "KSP is a real shop, not a one-man band. I own the endpoint and security slice across those fleets.",
-        "The interesting coordination is with whoever owns identity, the firewall, and the thing the user actually wanted to do."
+        "I work within KSP’s managed services team across client environments.",
+        "Client changes often involve coordinating with the people who own identity, networking, and the affected business workflow."
       ]
     },
     commute: {
@@ -224,7 +231,7 @@ window.IAN_FAQ = (function () {
     },
     english: {
       lines: [
-        "Plain English: I keep a bunch of companies' laptops and Macs patched, encrypted, and enrolled, and I show up when one of them gets attacked."
+        "I help companies control who can sign in, protect their data, and automate repetitive work in Microsoft 365."
       ]
     },
     private: {
@@ -237,11 +244,11 @@ window.IAN_FAQ = (function () {
         "Endpoint work is unfashionable. It's also the layer where security stops being a diagram and becomes whether a specific laptop in a specific person's bag is encrypted, patched, and reporting in.",
         "Twenty fleets teaches you that reliability is mostly the absence of exceptions."
       ],
-      link: { href: "/systems", text: "The long answer" }
+      link: { href: "/systems", text: "Read the client case notes" }
     },
     runbook: {
       lines: [
-        "Every environment change gets a runbook. Not for the auditor. For the version of me who has to touch this in eight months, or for whoever inherits it."
+        "I write system overviews, runbooks, and customer-facing procedures so the team can operate the change and troubleshoot it later."
       ]
     },
     socca: {
@@ -252,7 +259,7 @@ window.IAN_FAQ = (function () {
     },
     m365mcp: {
       lines: [
-        "m365mcp is an open-source Microsoft Graph integration server. Tenant data as something you can query, not a screenshot of a portal."
+        "m365mcp is a local MCP server that accesses Microsoft Graph using the signed-in user's delegated permissions."
       ]
     },
     terraformProj: {
@@ -275,7 +282,7 @@ window.IAN_FAQ = (function () {
     skill: {
       lines: [
         "Yes. That's in the day job.",
-        "Intune, Jamf, Autopilot, Group Policy, Atera, BitLocker, Entra, Azure, Microsoft 365, Huntress, Defender, PowerShell, Graph, Python, Terraform, Docker, Kubernetes — the resume has the rest."
+        "Intune, Jamf, Autopilot, Group Policy, Atera, BitLocker, Entra, Azure, Microsoft 365, Huntress, Defender, PowerShell, Microsoft Graph, Python, Terraform, Docker, Kubernetes — the resume has the rest."
       ],
       link: { href: "/resume", text: "Read the resume" }
     },
@@ -296,7 +303,7 @@ window.IAN_FAQ = (function () {
     },
     entra: {
       lines: [
-        "Yes. Entra ID, Conditional Access, hybrid and Entra join. A lot of the messy environments are half-joined on purpose and half-joined by accident."
+        "I work with Microsoft Entra ID, Conditional Access, and hybrid and Entra join. That includes identity incidents where the devices involved were unmanaged."
       ]
     },
     powershell: {
@@ -314,7 +321,7 @@ window.IAN_FAQ = (function () {
         "Audits and remediation mapped to CMMC L2, HIPAA, PCI DSS, and ISO 27001, with DISA STIGs and NIST as the control baseline underneath.",
         "The frameworks differ in vocabulary more than in substance. The question is always: what is configured, how do you know, and can you show me."
       ],
-      link: { href: "/systems", text: "The long answer" }
+      link: { href: "/systems", text: "Read the client case notes" }
     },
     edr: {
       lines: [
@@ -396,21 +403,15 @@ window.IAN_FAQ = (function () {
     },
     githubMore: {
       lines: [
-        "Thirty-plus public repos. The ones people ask about: m365mcp, powerbimcp, 365watchdog, cloudterraform, exo-arcocd, dioxideai, MAG, handy-pwsh-scripts, FreshdeskAI, adsec, tenetsec.",
-        "github.com/ianrelecker."
-      ]
-    },
-    stream: {
-      lines: [
-         "Electronic Radio composes music continuously — every note synthesized and arranged live on my server.",
-        "It moves through ambient, house, techno, synthwave, and breakbeat. You can find it on YouTube."
+        "Dioxide AI and Reflectime are the personal projects I feature here. My GitHub also has Microsoft 365 tools such as m365mcp, 365watchdog, and powerbimcp."
       ],
-      link: { href: "https://www.youtube.com/@relecker/live", text: "Watch on YouTube" }
+      link: { href: "https://github.com/ianrelecker", text: "See my repositories" }
     }
   };
 
   const keywords = {
     who: ['who are you', 'who is ian', 'who is this', 'introduce yourself', 'about you', 'about yourself'],
+    reflectime: ['reflectime', 'journaling app', 'journal app'],
     name: ['your name', 'full name', 'called'],
     location: ['where do you live', 'where are you based', 'where are you located', 'what city', 'los angeles', 'la', 'studio city', 'timezone', 'time zone', 'pacific'],
     title: ['your title', 'job title', 'what are you', 'computer person'],
@@ -425,7 +426,6 @@ window.IAN_FAQ = (function () {
     pgp: ['pgp', 'gpg', 'public key'],
     github: ['github', 'source code', 'repositories', 'repos'],
     linkedin: ['linkedin'],
-    twitter: ['twitter', 'tweet', ' x.com', '@ianrelecker'],
     resume: ['resume', 'cv', 'curriculum'],
     rate: ['hourly rate', 'day rate', 'how much do you charge', 'your rate', 'salary', 'compensation', 'what do you make'],
     remote: ['remote', 'hybrid', 'on site', 'onsite', 'in office', 'relocate', 'relocation'],
@@ -462,7 +462,6 @@ window.IAN_FAQ = (function () {
     powerbi: ['power bi', 'powerbi'],
     siem: ['siem', 'sentinel'],
     githubMore: ['how many repos', 'public repos', 'open source work'],
-    stream: ['youtube', 'radio', 'electronic radio', 'electronic music', 'generative music', 'live stream', 'streaming', 'ambient', 'house', 'techno', 'synthwave', 'breakbeat', 'twitch', 'blender', 'aibuilds3d', 'autonomous blender'],
     likejob: ['like your job', 'enjoy your job', 'do you like it', 'fun job'],
     stress: ['stressful', 'burnout', 'overwhelming', 'hard days'],
     oncall: ['on call', 'oncall', 'pager', 'after hours', '2am', '2 a.m'],
@@ -485,7 +484,8 @@ window.IAN_FAQ = (function () {
   };
 
   const followUps = {
-    who: ['days', 'background', 'contact'],
+    who: ['work', 'dioxide', 'days'],
+    reflectime: ['work', 'dioxide', 'contact'],
     name: ['who', 'contact', 'location'],
     location: ['remote', 'employer', 'contact'],
     title: ['days', 'employer', 'hire'],
@@ -500,7 +500,6 @@ window.IAN_FAQ = (function () {
     pgp: ['signal', 'email', 'contact'],
     github: ['work', 'm365mcp', 'terraformProj'],
     linkedin: ['resume', 'contact', 'github'],
-    twitter: ['contact', 'github', 'who'],
     resume: ['hire', 'stack', 'contact'],
     rate: ['contact', 'hire', 'days'],
     remote: ['location', 'contact', 'hire'],
@@ -536,8 +535,7 @@ window.IAN_FAQ = (function () {
     mag: ['githubMore', 'stack', 'python'],
     powerbi: ['m365mcp', 'githubMore', 'graph'],
     siem: ['socca', 'malibu', 'security'],
-    githubMore: ['work', 'm365mcp', 'watchdog'],
-    stream: ['ai', 'work', 'hot']
+    githubMore: ['work', 'm365mcp', 'watchdog']
   };
 
   const phrases = {};
@@ -604,7 +602,6 @@ window.IAN_FAQ = (function () {
   put('pgp', ['pgp', 'gpg', 'public key', 'encryption key', 'do you have pgp']);
   put('github', ['github', 'your github', 'source code', 'open source', 'repositories']);
   put('linkedin', ['linkedin', 'your linkedin', 'are you on linkedin']);
-  put('twitter', ['twitter', 'are you on twitter', 'are you on x', 'x.com', '@ianrelecker']);
   put('resume', [
     'resume', 'cv', 'can i see your resume', 'link to resume', 'pdf resume', 'curriculum vitae'
   ]);
@@ -638,6 +635,7 @@ window.IAN_FAQ = (function () {
   put('dioxide', [
     'what is dioxide', 'dioxide ai', 'your chatbot', 'local llm product'
   ]);
+  put('reflectime', ['what is reflectime', 'what is your journaling app']);
   put('physical', [
     'do you rack servers', 'structured cabling', 'hands on hardware', 'break fix', 'hardware repair',
     'mdf', 'idf', 'closet buildout'
@@ -677,7 +675,7 @@ window.IAN_FAQ = (function () {
     'should i hire you', 'why should i hire you', 'would you hire you', 'are you good'
   ]);
   put('work', [
-    'what are you building', 'side projects', 'what are you working on', 'current projects'
+    'what are you building', 'side projects', 'what are you working on', 'current projects', 'what tools have you built'
   ]);
   put('security', [
     'security philosophy', 'how do you think about security', 'your take on security'
@@ -738,12 +736,6 @@ window.IAN_FAQ = (function () {
     'codex', 'notion', 'grokbot', 'ai stack', 'what is your ai stack', 'whats your ai stack',
     'openchamber', 'ollama', 'do you use ai', 'agents'
   ]);
-  put('stream', [
-    'youtube stream', 'live radio', 'electronic radio',
-    'generative music', 'generative electronic music', 'what are you streaming', 'what is the radio',
-    'blender stream', 'twitch stream', 'aibuilds3d', 'autonomous blender', 'what happened to the blender stream'
-  ]);
-
   const skillTemplates = [
     'do you know', 'do you use', 'have you used', 'experience with', 'can you do',
     'are you good at', 'skills in', 'worked with', 'comfortable with', 'proficient in',
@@ -752,7 +744,7 @@ window.IAN_FAQ = (function () {
   const skillMap = {
     intune: 'intune', jamf: 'jamf', autopilot: 'windows', 'group policy': 'windows', gpo: 'windows',
     atera: 'skill', rmm: 'skill', bitlocker: 'windows', entra: 'entra', 'entra id': 'entra',
-    azure: 'azure', 'microsoft 365': 'skill', m365: 'skill', 'google workspace': 'skill', gcp: 'skill',
+    azure: 'azure', 'microsoft 365': 'consulting', m365: 'consulting', 'google workspace': 'skill', gcp: 'skill',
     huntress: 'edr', defender: 'edr', powershell: 'powershell', python: 'python', bash: 'skill',
     terraform: 'terraformProj', docker: 'skill', kubernetes: 'k8s', k8s: 'k8s', argocd: 'k8s',
     'active directory': 'entra', 'conditional access': 'entra', meraki: 'meraki', hyperv: 'skill',
@@ -768,13 +760,16 @@ window.IAN_FAQ = (function () {
     phrases[skill] = skillMap[skill];
   });
 
-  const skip = [
-    'are you looking for a job', 'are you open to work', 'open to work', 'job hunting',
-    'are you job hunting', 'are you on the market', 'can i recruit you', 'new opportunities',
-    'are you available for work', 'available for work', 'looking for work', 'looking for a job',
-    'currently looking for work', 'currently open to new opportunities', 'open to new opportunities',
-    'interested in new opportunities'
-  ].map((s) => s.replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim());
+  put('consulting', [
+    'microsoft 365 consulting', 'm365 consulting', 'office 365 consulting', 'office 365',
+    'what microsoft 365 work do you do', 'tell me about your microsoft 365 experience',
+    'microsoft 365 experience', 'm365 experience', 'how do you work with clients'
+  ]);
+  put('hire', [
+    'what roles are you looking for', 'what kind of role are you looking for',
+    'are you open to work', 'are you looking for a job', 'open to new opportunities',
+    'forward deployed engineer', 'forward deployed engineering', 'what is your forward deployed experience'
+  ]);
 
-  return { extra, keywords, followUps, phrases, skip };
+  return { extra, keywords, followUps, phrases };
 })();

@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ian Relecker</title>
-  <meta name="description" content="Ian Relecker — systems, security, and the tools I wish existed. Endpoint fleets, incident response, and on-device software from Los Angeles.">
+  <meta name="description" content="Ian Relecker’s personal site. Small apps, local AI, and Microsoft 365 client work from Los Angeles.">
   <meta name="theme-color" content="#0b0a09">
   <meta property="og:title" content="Ian Relecker">
-  <meta property="og:description" content="Systems, security, and the tools I wish existed.">
+  <meta property="og:description" content="Small apps, local AI, and Microsoft 365 client work.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://relecker.com/">
   <meta property="og:image" content="https://relecker.com/og.png">
+  <meta property="og:image:alt" content="Ian Relecker, computer person in Los Angeles">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ian Relecker">
-  <meta name="twitter:description" content="Systems, security, and the tools I wish existed.">
+  <meta name="twitter:description" content="Small apps, local AI, and Microsoft 365 client work.">
   <meta name="twitter:image" content="https://relecker.com/og.png">
   <link rel="canonical" href="https://relecker.com/">
   <link rel="alternate" type="text/plain" title="LLM brief" href="https://relecker.com/llms.txt">
@@ -24,9 +25,9 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/style.css?v=20261001-3">
-   <link rel="stylesheet" href="/footer.css?v=20261001-2">
-   <link rel="stylesheet" href="/home.css?v=20261001-3">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/footer.css">
+  <link rel="stylesheet" href="/home.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,15 +40,13 @@
       "url": "https://relecker.com/",
       "image": "https://relecker.com/headshot.jpeg?v=2",
       "jobTitle": "Systems administrator",
-      "description": "Systems, security, and on-device software. Endpoint fleets, incident response, and tools that keep data on the device.",
+      "description": "Computer person in Los Angeles. I build small apps, experiment with local AI, and work with Microsoft 365 clients.",
       "address": { "@type": "PostalAddress", "addressLocality": "Los Angeles", "addressRegion": "CA", "addressCountry": "US" },
       "sameAs": [
          "https://github.com/ianrelecker",
-         "https://www.linkedin.com/in/ian-relecker/",
-         "https://x.com/ianrelecker",
-         "https://www.youtube.com/@relecker"
+         "https://www.linkedin.com/in/ian-relecker/"
       ],
-      "knowsAbout": ["endpoint management", "cybersecurity", "Intune", "Jamf", "incident response", "on-device software"],
+      "knowsAbout": ["On-device software", "Local AI", "Microsoft 365", "Microsoft Entra ID", "Conditional Access", "Microsoft Graph", "PowerShell", "data loss prevention", "Microsoft Intune", "Microsoft Azure"],
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "California Lutheran University" }
       ],
@@ -81,130 +80,147 @@
     <div class="nav-inner">
       <a class="mark" href="/">Ian Relecker</a>
       <nav aria-label="Primary">
-          <a href="#ask">Ask</a>
-          <a href="#about">About</a>
-          <a href="#work">Work</a>
-           <a href="#connect">Connect</a>
-         <a href="/resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#ask">Q&amp;A</a>
+        <a href="#connect">Contact</a>
+        <a href="/resume">Resume</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section id="ask" class="doorway">
-      <div class="doorway__head">
-        <p class="kicker">computer person · los angeles</p>
-        <h1>Ian Relecker</h1>
-        <p class="lede">I keep systems honest and build the tools I wish existed. Sit down for a minute — ask me something.</p>
+    <section class="personal-hero" aria-labelledby="hero-title">
+      <div>
+        <p class="kicker">Computer person <span aria-hidden="true">/</span> Los Angeles</p>
+        <h1 id="hero-title">Ian Relecker</h1>
+        <p class="lede">I build small apps and tinker with AI that runs on my own hardware.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#projects">See projects <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#ask">Ask me something <span aria-hidden="true">→</span></a>
+        </div>
       </div>
+      <img class="personal-hero__portrait" src="/headshot.jpeg?v=2" alt="Portrait of Ian Relecker" width="453" height="453" fetchpriority="high">
+    </section>
 
-      <div class="chat-shell" id="chatShell">
-        <div class="chat-shell__shards" aria-hidden="true"></div>
-        <div class="chat-layout">
-          <div class="chat-window" aria-label="Conversation with Ian">
-            <div class="chat-presence">
-              <img src="headshot.jpeg?v=2" alt="Portrait of Ian Relecker" width="44" height="44">
-              <div>
-                <p class="chat-presence__name">Ian Relecker <span class="chat-presence__dot" aria-hidden="true"></span></p>
-                <p class="chat-presence__note">Written answers · not a live chat</p>
-              </div>
+    <section id="projects" class="home-section home-projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Out in the wild</h2>
+      </div>
+      <div class="project-grid">
+        <a class="project-card project-card--dioxide" href="https://github.com/ianrelecker/dioxideai">
+          <div class="project-card__header">
+            <img src="/images/dioxide-ai.webp" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <p class="project-card__topic">Local AI</p>
+              <h3>Dioxide AI</h3>
             </div>
-            <div id="chatLog" class="chat-log"></div>
-            <div id="chatStatus" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
-            <div class="chat-chips" id="chatChips" aria-label="Suggested questions"></div>
-            <form class="chat-form" id="chatForm" autocomplete="off">
-              <label class="visually-hidden" for="chatInput">Ask a question</label>
-              <input
-                class="chat-form__input"
-                id="chatInput"
-                name="q"
-                type="text"
-                maxlength="300"
-                placeholder="Ask me anything — fleets, local models, a bad day…"
-              >
-              <button class="chat-form__send" type="submit" id="chatSend">Ask</button>
-            </form>
           </div>
-        </div>
-      </div>
-
-    </section>
-
-    <section id="about" class="home-section home-about" aria-labelledby="about-title">
-      <div class="section-head">
-        <p class="kicker">a little context</p>
-        <h2 id="about-title">A little about me.</h2>
-      </div>
-      <div class="home-about__body">
-        <p class="home-about__statement">Make the system reliable.<br>Then make the work repeatable.</p>
-        <div class="home-about__copy">
-          <p>I’m a systems administrator and builder in Los Angeles. I keep roughly twenty client environments running and build local AI tools, on-device apps, and integrations that make the work easier.</p>
-          <a class="home-text-link" href="/resume">The formal version →</a>
-        </div>
+          <p class="project-card__description">A desktop app for chatting with models on your own hardware. Flip on web search when you want current results.</p>
+          <span class="project-card__link">View on GitHub <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="project-card" href="https://github.com/ianrelecker/Reflectime-iOS-App">
+          <div class="project-card__header">
+            <img src="/images/reflectime.webp" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <p class="project-card__topic">SwiftUI journal</p>
+              <h3>Reflectime</h3>
+            </div>
+          </div>
+          <p class="project-card__description">My computer science senior project became a journal for iPhone, iPad, and Mac, with iCloud sync across your devices.</p>
+          <span class="project-card__link">View on GitHub <span aria-hidden="true">↗</span></span>
+        </a>
       </div>
     </section>
 
-    <section id="work" class="work">
-      <div class="section-head">
-        <p class="kicker">selected work</p>
-        <h2>In the world</h2>
-      </div>
-      <div class="work-index">
-        <a class="work-row" href="/resume">
-          <span class="work-num">01</span>
-          <div class="work-body">
-            <h3>Endpoint systems</h3>
-            <p>Intune, Jamf, RMM, and EDR across roughly twenty client environments. Patching, compliance, and first response when an endpoint gets weird.</p>
-          </div>
-          <span class="work-go">experience →</span>
-        </a>
-        <a class="work-row" href="https://github.com/ianrelecker/dioxideai" target="_blank" rel="noopener">
-          <span class="work-num">02</span>
-          <div class="work-body">
-            <h3>Dioxide AI</h3>
-            <p>Local LLM chat with web results when you need them. Context stays put so regulated teams can actually use the model.</p>
-          </div>
-          <span class="work-go">github.com/ianrelecker/dioxideai ↗</span>
-        </a>
-         <a class="work-row" href="https://github.com/ianrelecker" target="_blank" rel="me noopener">
-           <span class="work-num">03</span>
-           <div class="work-body">
-              <h3>Open source &amp; integrations</h3>
-              <p>Microsoft Graph MCP, multi-cloud Terraform, Kubernetes delivery, and the other tools I needed enough to write.</p>
-           </div>
-           <span class="work-go">github.com/ianrelecker ↗</span>
-          </a>
-       </div>
-     </section>
+    <div class="home-conversation">
+      <section id="about" class="home-section home-about" aria-labelledby="about-title">
+        <div class="section-head">
+          <h2 id="about-title">A little about me</h2>
+        </div>
+        <p>I started out fixing computers and spent a stretch in city IT in Malibu. The repair habit stuck. I still like figuring out what breaks, what a tool can do with the network unplugged, and what’s worth building myself.</p>
+      </section>
 
-   </main>
+      <section id="ask" class="home-section home-qa" aria-labelledby="ask-title">
+        <div class="section-head">
+          <h2 id="ask-title">Ask me something</h2>
+        </div>
+        <noscript><p>Browse <a href="#projects">my projects</a> or <a href="#work">my client work</a>.</p></noscript>
+        <div class="chat-shell" id="chatShell" hidden>
+          <div class="chat-shell__shards" aria-hidden="true"></div>
+          <div class="chat-layout">
+            <div class="chat-window" aria-label="Written Q&amp;A with Ian">
+              <div class="chat-presence">
+                <img src="/headshot.jpeg?v=2" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <p class="chat-presence__name">Ian Relecker</p>
+                  <p class="chat-presence__note">Prewritten answers</p>
+                </div>
+              </div>
+              <div id="chatLog" class="chat-log"></div>
+              <div id="chatStatus" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+              <div class="chat-chips" id="chatChips" aria-label="Suggested questions"></div>
+              <form class="chat-form" id="chatForm" autocomplete="off">
+                <label class="visually-hidden" for="chatInput">Ask a question</label>
+                <input class="chat-form__input" id="chatInput" name="q" type="text" maxlength="300" placeholder="Ask about my apps, local AI, or work">
+                <button class="chat-form__send" type="submit" id="chatSend">Ask</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="work" class="home-section home-work" aria-labelledby="work-title">
+      <div>
+        <div class="section-head">
+          <p class="kicker">Work</p>
+          <h2 id="work-title">Microsoft 365 client work</h2>
+        </div>
+        <p>I help clients secure Microsoft 365 and automate the work of running it. At KSP Systems, I assess what’s in place, stage changes, and write the runbooks teams use after rollout.</p>
+        <a class="home-text-link" href="/resume">View my resume <span aria-hidden="true">→</span></a>
+      </div>
+      <div>
+        <ul class="case-links" aria-label="Client case notes">
+          <li><a href="/systems#identity">Responding to identity compromise <span aria-hidden="true">→</span></a></li>
+          <li><a href="/systems#data-protection">Staging DLP across 130 devices <span aria-hidden="true">→</span></a></li>
+          <li><a href="/systems#automation">Automating tenant reporting with Graph <span aria-hidden="true">→</span></a></li>
+        </ul>
+        <nav class="work-tools" aria-label="Microsoft 365 projects">
+          <a href="https://github.com/ianrelecker/m365mcp">m365mcp <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ianrelecker/365watchdog">365watchdog <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ianrelecker/powerbimcp">powerbimcp <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-foot frontier-foot" id="connect">
     <div class="frontier-foot__inner">
       <div class="frontier-foot__grid">
         <div class="frontier-foot__identity">
-          <a class="frontier-foot__brand" href="#ask"><span aria-hidden="true">✦</span> Ian Relecker</a>
-          <p class="frontier-foot__intro">Systems that stay honest.<br>Tools that keep things local.<br>A little curiosity, always.</p>
+          <a class="frontier-foot__brand" href="/"><span aria-hidden="true">✦</span> Ian Relecker</a>
           <a class="frontier-foot__email" href="mailto:ianrelecker@gmail.com">ianrelecker@gmail.com</a>
           <p class="frontier-foot__location">Los Angeles, California</p>
         </div>
         <nav class="frontier-foot__column" aria-label="Explore">
           <h2>Explore</h2>
-          <a href="#ask">Ask me something</a>
-          <a href="#work">Selected work</a>
           <a href="#about">About Ian</a>
+          <a href="#work">Client work</a>
+          <a href="#ask">Q&amp;A</a>
           <a href="/resume">Resume</a>
         </nav>
         <nav class="frontier-foot__column" aria-label="Projects">
           <h2>Projects</h2>
-          <a href="https://github.com/ianrelecker/dioxideai" target="_blank" rel="noopener">Dioxide AI ↗</a>
-          <a href="https://github.com/ianrelecker" target="_blank" rel="me noopener">Open source ↗</a>
-          <a href="/llms.txt">For the machines</a>
+          <a href="#projects">Personal projects</a>
+          <a href="/reflectime/privacy">Reflectime privacy</a>
+          <a href="/llms.txt">Plain-text profile</a>
         </nav>
         <div class="frontier-foot__column frontier-foot__hello">
-          <h2>Say hello</h2>
-          <p>Have a hard problem, a good question, or something worth building?</p>
-          <a class="frontier-foot__cta" href="mailto:ianrelecker@gmail.com">Let’s talk <span aria-hidden="true">→</span></a>
+          <h2>Get in touch</h2>
+          <p>Want to talk shop, ask about an app, or share something you’re building?</p>
+          <a class="frontier-foot__cta" href="mailto:ianrelecker@gmail.com">Email Ian <span aria-hidden="true">→</span></a>
           <a class="frontier-foot__secure" href="/pgpkeys">PGP keys for careful conversations ↗</a>
         </div>
       </div>
@@ -212,7 +228,6 @@
         <nav class="frontier-foot__social" aria-label="Elsewhere">
           <a href="https://github.com/ianrelecker" target="_blank" rel="me noopener">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/ian-relecker/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://x.com/ianrelecker" target="_blank" rel="me noopener">X ↗</a>
         </nav>
         <p>© <span id="year">2026</span> Ian Relecker</p>
         <button id="hashtag" type="button">Stay curious. <span aria-hidden="true">✦</span></button>
@@ -221,7 +236,7 @@
     <img class="frontier-foot__landscape" src="/desert-landscape.svg?v=2" alt="" width="1600" height="340" loading="lazy">
   </footer>
 
-   <script src="/faq.js?v=20261001-3"></script>
+  <script src="/faq.js"></script>
   <script>
     (function () {
       const year = document.getElementById('year');
@@ -246,29 +261,24 @@
       const responses = {
         work: {
           lines: [
-            "My work AI stack is Codex and Notion. For personal use, it's Grokbot. Codex helps me work through engineering tasks; Notion keeps the notes, tasks, and follow-ups organized.",
-            "Dioxide AI is a separate local chatbot project, built so context stays put. GitHub has the rest.",
-            "And the day job: roughly twenty fleets, Intune, Jamf, EDR, and the unglamorous glue."
+            "I built Dioxide AI for chatting with local models and Reflectime for journaling on iPhone, iPad, and Mac. Both projects are on GitHub."
           ],
-          link: { href: "https://github.com/ianrelecker", text: "GitHub" }
+          more: [
+            "I also build Microsoft 365 tools. m365mcp connects a desktop client to Microsoft Graph through delegated permissions. 365watchdog checks Microsoft 365 logs and sends email alerts."
+          ],
+          link: { href: "#projects", text: "See my projects" }
         },
         days: {
           lines: [
-            "Endpoint engineering, mostly. Roughly twenty client fleets on Intune, Autopilot, Jamf, Group Policy, and RMM — Windows and macOS.",
-            "Then the security half: EDR escalations, baselines against NIST and CIS, audits mapped to CMMC L2, HIPAA, PCI DSS, ISO 27001.",
-            "The interesting days are the bad ones. A SYSTEM-level web shell on a production server. An adversary-in-the-middle identity compromise. Containment first, then the runbook."
+            "I'm a Systems Administrator at KSP Systems, where I work across roughly 20 client environments. That includes Microsoft 365 tenant reporting, identity investigations, security assessments, and policy rollouts.",
+            "I document environment changes in runbooks and customer-facing procedures so the client team can operate them."
           ],
-          more: [
-            "A lot of it is quiet. Packaging, compliance drift, a Mac that won't take Platform SSO out, a developer blocked by WDAC.",
-            "Then someone forwards an EDR page and the day changes shape. That's the job."
-          ],
-          link: { href: "/systems", text: "The long answer" }
+          link: { href: "/systems", text: "Read the client case notes" }
         },
         background: {
           lines: [
-            "M.S. in Information Technology with a cybersecurity concentration, B.S. in Computer Science — both from Cal Lutheran.",
-            "I spent years repairing machines at volume, then ran city IT in Malibu, and now I administer endpoint fleets as a consultant.",
-            "The through-line is the same: make the system boringly reliable, then automate the parts that aren't."
+            "I have an M.S. in Information Technology and a B.S. in Computer Science from California Lutheran University.",
+            "I started in technical repair at Geek Squad, moved into municipal IT at the City of Malibu, and now work across client environments at KSP Systems."
           ],
           link: { href: "/resume", text: "Read the resume" }
         },
@@ -288,65 +298,53 @@
         },
         dioxide: {
           lines: [
-            "A local chatbot, with web results when you actually need them. The point is that context stays put.",
-            "Plenty of teams are told they can't use a model because the data can't leave the building. Running it locally turns that from a policy fight into a deployment question.",
-            "It's a local-model project. For work, I use Codex and Notion. For personal use, I use Grokbot."
-          ]
+            "Dioxide AI is a desktop chat app for local models. I can run a model on my own hardware and turn on web search when I want current results."
+          ],
+          link: { href: "https://github.com/ianrelecker/dioxideai", text: "See Dioxide AI on GitHub" }
         },
         rollout: {
           lines: [
-            "In phases, and the phases are not decoration. Endpoint DLP across a 130-endpoint environment is the example I reach for.",
-            "Ten Intune and Entra-joined devices onboarded by policy, a hundred and twenty AD domain-joined by GPO. Two delivery mechanisms, one policy intent.",
-            "Audit-only, then block-with-override, then full block. Audit tells you what people actually do, which is never what the policy author assumed. Block-with-override tells you who screams and whether they had a point. Only then does the door close.",
-            "Skipping to phase three is how you teach a company that security is the thing that stops them working."
+            "I planned and staged DLP across 130 devices. Ten Entra-joined devices were onboarded through Intune policy and 120 Active Directory domain-joined devices through Group Policy.",
+            "The plan progressed from audit-only to blocking with an override and then full enforcement. That gave the team a way to see what the policy would affect and where users needed exceptions."
           ],
           more: [
-            "There was also a classification scanner against on-prem file shares, because DLP without knowing what's actually in the shares is theater.",
-            "Same instinct on a ~300-machine browser migration: don't cut over on a Monday and find out the finance add-in dies."
+            "The work also included a classification scanner for on-premises file shares.",
+            "I also scoped a managed browser migration tied to Microsoft 365 for roughly 300 machines, including how to carry over profiles and settings."
           ],
-          link: { href: "/systems", text: "The long answer" }
+          link: { href: "/systems#data-protection", text: "Read the rollout case note" }
         },
         incident: {
           lines: [
-            "A SYSTEM-level web shell on a production server. An adversary-in-the-middle identity compromise. Those are the two I think about.",
-            "Containment first — always. Scope it, cut it off, then work the runbook. The instinct to start investigating before you've stopped the bleeding is the expensive one.",
-            "Afterward the honest question isn't who did it, it's what configuration made it possible and what evidence would have caught it sooner.",
-            "The interesting days are the bad ones."
+            "I've led identity incident investigations through closure, including adversary-in-the-middle compromises involving unmanaged devices with no Entra ID record.",
+            "I start with containment, then scope what was affected and document the findings for the people responsible for the environment."
           ],
-          more: [
-            "The web shell was on an isolated production Windows Server 2019 host. Huntress put it in front of me. Contain, then figure out what it touched, then fix the class of thing — not just that instance.",
-            "The AiTM cases were identity. Unmanaged devices with no Entra record. Same pattern: stop the bleeding, then write down how it got in."
-          ],
-          link: { href: "/systems", text: "The long answer" }
+          link: { href: "/systems#identity", text: "Read the identity case note" }
         },
         automation: {
           lines: [
-            "Anything that would otherwise mean a technician walking to two hundred machines.",
-            "The lever is PowerShell in SYSTEM context, pushed through RMM. One engineering test lab needed instrumentation across every workstation — a deployment script replaced the walk, with detection idempotent against Add/Remove inventory so a re-run is never a re-install.",
-            "Same instinct for reporting. Tenant data comes out of Microsoft Graph through open-source Python servers, not screenshots of a portal. A number you can re-derive next month is worth more than a number you wrote down."
-          ]
+            "I maintain Python integrations with Microsoft Graph for Microsoft 365 tenant reporting and administration. That lets the team rerun a report from the source data.",
+            "I also use PowerShell for deployment and remediation. In an engineering lab I replaced per-workstation installs with a script that could detect existing software and run safely again."
+          ],
+          link: { href: "/systems#automation", text: "Read the automation case note" }
         },
         stack: {
           lines: [
-            "AI: Codex and Notion for work; Grokbot for personal use.",
-            "Endpoint: Intune, Autopilot, Jamf, Group Policy, Atera RMM, BitLocker, silent MSI/EXE packaging.",
-            "Identity and cloud: Entra ID, Conditional Access, Active Directory, Microsoft 365, Azure, Google Workspace and GCP.",
-            "Scripting and infra: PowerShell, Microsoft Graph API, Python, Bash, Terraform, Docker, Kubernetes with ArgoCD.",
-            "Security: Huntress and Defender for EDR, endpoint DLP, vulnerability management, with NIST, CIS, and DISA STIGs as the baseline underneath."
+            "Microsoft 365, Entra ID, Conditional Access, and Azure for tenant and identity work.",
+            "Microsoft Graph, PowerShell, Python, and Git for automation. Intune and Group Policy for policy deployment. Defender and Sentinel for security work."
           ],
           link: { href: "/resume", text: "Read the resume" }
         },
         hire: {
           lines: [
-            "Depends who's asking. If you need someone who will click through Intune forever and never write the script, no.",
-            "If you need the person who turns twenty slightly-different fleets into one boringly reliable system — and shows up when an endpoint gets weird — that's the job I already have."
+            "I'm pursuing Microsoft 365 consulting roles that combine direct client work with hands-on delivery. My strongest areas are Entra ID, security rollout planning, and Microsoft Graph automation.",
+            "I like owning the work through assessment, implementation, and handoff. That's the part of forward-deployed engineering that fits how I work."
           ],
           link: { href: "/resume", text: "Read the resume" }
         },
         malibu: {
           lines: [
-            "City IT is public-service constraints with private-sector uptime expectations.",
-            "You learn to ship the thing that still works when half the building is at a council meeting and the other half is on a beach. Nobody cares about your elegant design if the inspection iPads are dead."
+            "At the City of Malibu I assessed control gaps and led implementations involving Active Directory, Azure, Intune, data loss prevention, and security monitoring.",
+            "That work taught me to account for the different workflows of each department when rolling out shared tools."
           ]
         },
         hot: {
@@ -357,7 +355,7 @@
         },
         contact: {
           lines: [
-            "Email is ianrelecker@gmail.com. GitHub, LinkedIn, and X are down at the bottom of this page.",
+            "Email is ianrelecker@gmail.com. GitHub and LinkedIn are at the bottom of this page.",
             "For careful conversations, grab a PGP key — or Signal, @relecker.01."
           ],
           link: { href: "/pgpkeys", text: "PGP keys" }
@@ -373,18 +371,12 @@
             "Morning briefs, ticket drafts, this site. If it's repetitive and I have an API, an agent gets a runbook."
           ],
           link: { href: "https://github.com/ianrelecker", text: "GitHub" }
-        },
-        stream: {
-          lines: [
-             "Electronic Radio composes music continuously — every note synthesized and arranged live on my server.",
-            "It moves through ambient, house, techno, synthwave, and breakbeat. You can find it on YouTube."
-          ],
-          link: { href: "https://www.youtube.com/@relecker/live", text: "Watch on YouTube" }
         }
       };
 
       // Match free-text questions to the written answers on this page.
       const keywords = {
+        consulting: ['microsoft 365 consulting', 'microsoft 365', 'm365 consulting', 'm365', 'office 365', 'tenant administration', 'client delivery', 'consulting experience'],
         work:       ['building', 'building right now', 'project', 'projects', 'working on', 'now', 'current'],
         days:       ['all day', 'day to day', 'daily', 'what do you do', 'work like'],
         background: ['background', 'school', 'degree', 'study', 'studied', 'education', 'college', 'university', 'masters', 'career', 'history'],
@@ -392,45 +384,45 @@
         learning:   ['learning', 'learn', 'roadmap', 'next', 'studying', 'kubernetes', 'k8s', 'curious'],
         dioxide:    ['dioxide', 'dioxide ai'],
         ai:         ['ai guy', 'into ai', 'local model', 'local llm', 'your setup', 'homelab', 'codex', 'notion', 'grokbot', 'ai stack', 'openchamber', 'ollama', 'mcp'],
-        stream:     ['youtube', 'radio', 'electronic radio', 'electronic music', 'generative music', 'live stream', 'streaming', 'ambient', 'house', 'techno', 'synthwave', 'breakbeat', 'twitch', 'blender', 'aibuilds3d', 'autonomous blender'],
         rollout:    ['rollout', 'roll out', 'ship', 'deploy', 'dlp', 'phase', 'phases', 'migration', 'fleets not catch', 'catch fire'],
         incident:   ['incident', 'breach', 'compromise', 'hacked', 'attack', 'web shell', 'webshell', 'bad day', 'response', 'ir'],
         automation: ['automate', 'automation', 'script', 'scripting', 'powershell', 'graph', 'tooling'],
         stack:      ['stack', 'toolkit', 'tools', 'tech', 'technologies', 'skills', 'intune', 'jamf', 'terraform', 'docker'],
-        hire:       ['hire you', 'hire', 'hiring', 'would you hire', 'good at', 'why you'],
+        hire:       ['hire you', 'hire', 'hiring', 'would you hire', 'good at', 'why you', 'forward deployed engineer', 'forward deployed engineering', 'what roles', 'open to work'],
         malibu:     ['malibu', 'city it', 'city', 'public sector', 'municipal'],
         hot:        ['hot take', 'ai in', 'artificial intelligence', 'opinion on ai'],
         contact:    ['contact', 'reach', 'email', 'get in touch', 'talk', 'available', 'signal', 'pgp']
       };
 
       const prompts = {
-        work: 'What are you building?',
-        days: 'What do you actually do all day?',
+        consulting: 'What Microsoft 365 work do you do?',
+        work: 'What tools have you built?',
+        days: 'What do you do at KSP Systems?',
         background: "What's your background?",
         security: 'How do you think about security?',
         learning: "What's on the learning roadmap?",
         dioxide: "What's Dioxide AI?",
+        reflectime: "What's Reflectime?",
         ai: "What's the AI setup?",
-        stream: "What's Electronic Radio?",
-        rollout: 'How do twenty fleets not catch fire?',
-        incident: 'Tell me about a bad day.',
+        rollout: 'How do you roll out a security change?',
+        incident: 'What identity incidents have you handled?',
         automation: 'What do you automate?',
         stack: "What's in the toolkit?",
-        hire: 'Would you hire you?',
+        hire: 'What roles are you looking for?',
         malibu: 'What did city IT teach you?',
         hot: 'Hot take on AI in this job?',
         contact: 'How do I reach you?'
       };
 
       const followUps = {
-        work: ['ai', 'stream', 'days'],
+        consulting: ['automation', 'rollout', 'hire'],
+        work: ['reflectime', 'dioxide', 'consulting'],
         days: ['incident', 'automation', 'hire'],
         background: ['malibu', 'hire', 'learning'],
         security: ['incident', 'dioxide', 'rollout'],
         learning: ['ai', 'k8s', 'hot'],
         dioxide: ['ai', 'hot', 'security'],
-        ai: ['stream', 'dioxide', 'hot'],
-        stream: ['ai', 'work', 'hot'],
+        ai: ['dioxide', 'reflectime', 'hot'],
         rollout: ['incident', 'automation', 'days'],
         incident: ['security', 'rollout', 'days'],
         automation: ['stack', 'rollout', 'days'],
@@ -441,7 +433,7 @@
         contact: ['hire', 'work', 'background']
       };
 
-      const starters = ['days', 'incident', 'ai', 'hire', 'rollout', 'contact'];
+      const starters = ['work', 'dioxide', 'consulting', 'reflectime', 'contact'];
 
       const faq = window.IAN_FAQ || { extra: {}, phrases: {}, keywords: {}, followUps: {} };
       Object.assign(responses, faq.extra);
@@ -455,10 +447,6 @@
       const matchQuestion = (text) => {
         const q = normQ(text);
         if (!q) return null;
-        if ((faq.skip || []).some((phrase) => {
-          const skipped = normQ(phrase);
-          return skipped && (q === skipped || q.indexOf(skipped) !== -1);
-        })) return null;
         if (faq.phrases && faq.phrases[q]) return faq.phrases[q];
         let phraseHit = null;
         let phraseLen = 0;
@@ -622,7 +610,7 @@
           return { lines: ["Hey. What's up — work question, or just poking around?"] };
         }
         if (/^(how are you|how re you|hows it going|how is it going|how you doing|you good|you alright)$/.test(q)) {
-          return { lines: ["Good. Fleets are quiet, which is the goal. You?"] };
+          return { lines: ["Doing well. What brought you here?"] };
         }
         if (/^(good morning|morning|good afternoon|afternoon|good evening|evening)$/.test(q)) {
           return { lines: ["Hey. Ask me something when you're ready."] };
@@ -643,7 +631,7 @@
           return { lines: ["Good. Ask me something when you want."] };
         }
         if (/^(just looking|just browsing|checking you out|poking around|looking around)$/.test(q)) {
-          return responses.browsing || { lines: ["Poke around. Chips below, or type."] };
+          return responses.browsing || { lines: ["Pick a suggested question below or type your own."] };
         }
         return null;
       };
@@ -719,12 +707,12 @@
         const payload = lastKey ? {
           lines: [
             "I don't have that one written down.",
-            "Want more on what we were just talking about, or ask about the fleets, the AI setup, or a bad day."
+            "Try asking for more on the last answer, or pick a suggested question."
           ]
         } : {
           lines: [
             "I don't have that one written down.",
-            "Ask about the fleets, the AI setup, a bad day — or email the real me, ianrelecker@gmail.com."
+            "Try asking about Dioxide AI, Reflectime, or my Microsoft 365 work. You can also email me at ianrelecker@gmail.com."
           ]
         };
 
@@ -745,8 +733,7 @@
         });
       }
 
-      addMessage('ai', { lines: ["Hey — I'm Ian. Ask me something."] });
-      announceAnswer({ lines: ["Hey — I'm Ian. Ask me something."] });
+      if (chatShell) chatShell.hidden = false;
       renderChips();
 
       const triggerBreak = () => {
@@ -784,6 +771,6 @@
       if (hashtag) hashtag.addEventListener('click', triggerBreak);
     })();
   </script>
-   <script src="/site.js"></script>
- </body>
- </html>
+  <script src="/site.js"></script>
+</body>
+</html>

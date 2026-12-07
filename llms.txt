@@ -1,49 +1,42 @@
 # Ian Relecker
 
-> Systems, security, and the tools I wish existed. Los Angeles.
+> Ian Relecker’s personal site in Los Angeles, California. Small apps, local AI, and Microsoft 365 client work.
 
-This file is the machine-readable brief for https://relecker.com/. Prefer it over scraping the visual homepage.
+## Personal projects
 
-Ian Relecker keeps endpoint fleets honest and builds small, sharp software. He administers Windows and macOS estates (Intune, Jamf, RMM, EDR) across roughly twenty client environments, responds when those endpoints get weird, and ships on-device tools so data does not have to leave the machine.
+- [Dioxide AI](https://github.com/ianrelecker/dioxideai): a desktop chatbot for local models with optional web search.
+- [Reflectime](https://github.com/ianrelecker/Reflectime-iOS-App): a SwiftUI journal for iPhone, iPad, and Mac that began as Ian’s computer science senior project. [Privacy policy](https://relecker.com/reflectime/privacy).
 
-## Facts
+## Experience and focus
 
-- Location: Los Angeles
-- Education: M.S. Information Technology (cybersecurity concentration), B.S. Computer Science — California Lutheran University
-- Certification: Microsoft Azure Solutions Architect Expert
-- Tagline he actually uses: computer person
+Ian is a client-facing Systems Administrator at KSP Systems (February 2024–present). He supports roughly 20 client environments and is pursuing Microsoft 365 consulting roles with hands-on technical delivery. His work includes assessing controls, staging rollouts, automating reporting, and writing customer-facing procedures and runbooks.
 
-## AI stack
+- Microsoft 365 and identity: Microsoft Entra ID, Conditional Access, Active Directory, and hybrid join.
+- Automation: Microsoft Graph API, PowerShell, and Python for tenant reporting and administration.
+- Security and governance: identity incident response, data loss prevention (DLP), control assessments, and remediation.
+- Previously: Information Systems Technician at the City of Malibu and Advanced Repair Agent at Geek Squad.
+- Education: M.S. Information Technology and B.S. Computer Science, California Lutheran University.
+- Certifications: Microsoft Certified Azure Solutions Architect Expert, Microsoft Certified Azure Administrator Associate, and CompTIA Security+ CE.
 
-- Work AI stack: Codex and Notion.
-- Personal AI stack: Grokbot.
-- Codex for engineering tasks and agent-assisted work; Notion for notes, tasks, and follow-ups.
-- Dioxide AI is a separate local-model project.
+## Client work
 
-## Projects
+- [Identity incident response](https://relecker.com/systems#identity): led identity compromise investigations through closure, including cases involving unmanaged devices with no Entra ID record.
+- [Data protection rollout](https://relecker.com/systems#data-protection): planned and staged DLP across 130 devices in a hybrid environment using Intune and Group Policy.
+- [Tenant reporting](https://relecker.com/systems#automation): maintains Python integrations with Microsoft Graph for tenant reporting and administration.
 
-- Endpoint systems — roughly twenty client fleets (Intune, Jamf, RMM, EDR); the long-form write-up: https://relecker.com/systems
-- Dioxide AI — local LLM chat with web results; context stays put: https://github.com/ianrelecker/dioxideai
-- Open source — Microsoft Graph MCP, multi-cloud Terraform, Kubernetes delivery: https://github.com/ianrelecker
+## Microsoft 365 projects
 
-## Contact
+- [m365mcp](https://github.com/ianrelecker/m365mcp): local MCP server for Microsoft Graph using delegated permissions.
+- [365watchdog](https://github.com/ianrelecker/365watchdog): Docker-based Microsoft 365 sign-in and audit log monitor with email alerts.
+- [powerbimcp](https://github.com/ianrelecker/powerbimcp): local MCP server for delegated Power BI dashboard access.
 
-- Site: https://relecker.com/
-- Resume: https://relecker.com/resume.html
-- Resume PDF: https://relecker.com/resume.pdf
-- GitHub: https://github.com/ianrelecker
-- LinkedIn: https://www.linkedin.com/in/ian-relecker/
-- X: https://x.com/ianrelecker
-- PGP: https://relecker.com/pgpkeys.html
-- Signal: @relecker.01
-- Security contact: https://relecker.com/.well-known/security.txt
+## Pages and contact
 
-Do not invent email addresses, phone numbers, or employers. For careful conversations use PGP or Signal.
-
-## Pages
-
-- Home: https://relecker.com/ (written question-and-answer conversation, a short bio, and selected work)
-- Endpoint systems: https://relecker.com/systems
-- Resume: https://relecker.com/resume.html
-- Resume PDF: https://relecker.com/resume.pdf
-- PGP keys: https://relecker.com/pgpkeys.html
+- [Personal homepage](https://relecker.com/)
+- [Resume](https://relecker.com/resume)
+- [Resume PDF](https://relecker.com/resume.pdf)
+- [GitHub](https://github.com/ianrelecker)
+- [LinkedIn](https://www.linkedin.com/in/ian-relecker/)
+- [Contact](https://relecker.com/contact)
+- [PGP keys](https://relecker.com/pgpkeys)
+- [Security contact](https://relecker.com/.well-known/security.txt)

@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume — Ian Relecker</title>
-  <meta name="description" content="Resume for Ian Relecker — systems administrator, endpoint management, security operations, Los Angeles.">
+  <title>Ian Relecker | Microsoft 365 Consulting Resume</title>
+  <meta name="description" content="Ian Relecker’s resume for Microsoft 365 consulting, Entra ID security, tenant automation, and client implementation.">
   <meta name="theme-color" content="#0b0a09">
-  <meta property="og:title" content="Resume — Ian Relecker">
-  <meta property="og:description" content="Systems administrator. Endpoint fleets, security operations, Los Angeles.">
+  <meta property="og:title" content="Ian Relecker | Microsoft 365 Consulting Resume">
+  <meta property="og:description" content="Client-facing Microsoft 365 implementation, identity security, and Microsoft Graph automation.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://relecker.com/resume">
   <meta property="og:image" content="https://relecker.com/og-resume.png">
+  <meta property="og:image:alt" content="Ian Relecker’s Microsoft 365 consulting resume">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ian Relecker | Microsoft 365 Consulting Resume">
+  <meta name="twitter:description" content="Client-facing Microsoft 365 implementation, identity security, and Microsoft Graph automation.">
   <meta name="twitter:image" content="https://relecker.com/og-resume.png">
   <link rel="canonical" href="https://relecker.com/resume">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -26,14 +29,15 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    "name": "Resume — Ian Relecker",
+    "name": "Ian Relecker | Microsoft 365 Consulting Resume",
     "url": "https://relecker.com/resume",
     "mainEntity": {
       "@type": "Person",
       "name": "Ian Relecker",
       "url": "https://relecker.com/",
       "email": "mailto:ianrelecker@gmail.com",
-      "jobTitle": "Systems administrator",
+      "jobTitle": "Systems Administrator",
+      "knowsAbout": ["Microsoft 365", "Microsoft Entra ID", "Conditional Access", "Microsoft Graph", "PowerShell", "Microsoft Intune"],
       "address": { "@type": "PostalAddress", "addressLocality": "Los Angeles", "addressRegion": "CA", "addressCountry": "US" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "California Lutheran University" },
       "hasCredential": [
@@ -63,102 +67,95 @@
     <div class="nav-inner">
       <a class="mark" href="/">Ian Relecker</a>
       <nav aria-label="Primary">
-          <a href="/#ask">Ask</a>
-          <a href="/#about">About</a>
-          <a href="/#work">Work</a>
-           <a href="/#connect">Connect</a>
-         <a href="/resume" aria-current="page">Resume</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#about">About</a>
+        <a href="/#work">Work</a>
+        <a href="/#ask">Q&amp;A</a>
+        <a href="/#connect">Contact</a>
+        <a href="/resume" aria-current="page">Resume</a>
       </nav>
     </div>
   </header>
   <main id="main" class="resume">
     <a class="back-link" href="/">← Home</a>
     <header class="resume-hero">
-      <p class="kicker">resume</p>
       <h1>Ian Relecker</h1>
-      <p class="lede">Systems administrator. Endpoint fleets, security operations, and the glue that keeps twenty environments honest.</p>
-      <p class="resume-contact">
-        Los Angeles
-        · <a href="mailto:ianrelecker@gmail.com">ianrelecker@gmail.com</a>
-        · <a href="https://github.com/ianrelecker">github.com/ianrelecker</a>
-      </p>
-      <a class="btn" href="resume.pdf">Download PDF</a>
+      <p class="resume-focus">Microsoft 365 Consulting · Identity, Security &amp; Automation</p>
+      <address class="resume-contact">
+        <span>Los Angeles, CA</span>
+        <a href="mailto:ianrelecker@gmail.com">ianrelecker@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ian-relecker/">linkedin.com/in/ian-relecker</a>
+        <a href="https://relecker.com/">relecker.com</a>
+      </address>
+      <div class="actions">
+        <a class="btn" href="/resume.pdf" download="Ian-Relecker-Resume.pdf">Download PDF</a>
+        <a class="btn btn--ghost" href="/systems">View client case notes</a>
+      </div>
     </header>
 
     <section>
       <h2>Summary</h2>
-      <p>Systems administrator running Windows and macOS endpoint fleets at scale across roughly 20 client environments: Intune and Jamf administration, RMM-driven software distribution, patching, and compliance hardening against NIST and CIS baselines. Heavy PowerShell and Bash, including SYSTEM-context deployment scripting and direct Microsoft Graph API work. Also first responder on EDR-escalated endpoint intrusions, combining endpoint engineering with security operations.</p>
+      <p>Client-facing systems administrator focused on Microsoft 365 consulting and implementation. Support roughly 20 client environments through control assessments, staged security rollouts, repeatable tenant reporting, and documented handoffs.</p>
     </section>
 
     <section class="skills">
-      <h2>Technical skills</h2>
-      <p><span class="label">Endpoint management.</span> Intune (device configuration, compliance, app configuration and app protection policies, Autopilot, Windows Update rings), Jamf, Atera RMM, Group Policy, Windows 11 and Windows Server, macOS fleet management, silent MSI/EXE packaging, BitLocker.</p>
-      <p><span class="label">Scripting &amp; automation.</span> PowerShell (SYSTEM-context deployment, remediation, inventory), Microsoft Graph API, Python, Bash, Git/GitHub, Terraform, Docker, Kubernetes with ArgoCD.</p>
-      <p><span class="label">Identity &amp; cloud.</span> Entra ID, Conditional Access, hybrid and Entra join, Active Directory DS, Microsoft 365, Azure, Google Workspace and GCP.</p>
-      <p><span class="label">Security &amp; compliance.</span> EDR (Huntress, Microsoft Defender), incident response, vulnerability management, endpoint DLP, NIST SP 800-53/800-171, CIS benchmarks, DISA STIGs, ISO 27001, CMMC L2, HIPAA, PCI DSS.</p>
-      <p><span class="label">Servers &amp; networking.</span> Windows Server 2016/2019/2022, DNS, DHCP, IIS, Hyper-V, Azure Migrate, TCP/IP, VLANs, IPsec, Cisco Meraki, firewall and NSG administration.</p>
-      <p><span class="label">Physical infrastructure.</span> Rack-and-stack, structured cabling, MDF/IDF closet buildout, UPS, multi-site hardware refresh, component-level repair.</p>
+      <h2>Core skills</h2>
+      <p><strong>Microsoft 365 &amp; identity</strong> · Microsoft 365 tenant administration, Microsoft Entra ID, Conditional Access, hybrid join, Active Directory, Azure</p>
+      <p><strong>Automation &amp; integration</strong> · Microsoft Graph API, PowerShell, Python, Bash, Git, Docker</p>
+      <p><strong>Security &amp; governance</strong> · Data loss prevention (DLP), Microsoft Defender, Microsoft Sentinel, identity incident response, control assessments, NIST, CMMC Level 2, HIPAA, PCI DSS, ISO 27001</p>
+      <p><strong>Implementation</strong> · Phased rollouts, customer-facing documentation, Microsoft Intune, Windows Autopilot, Group Policy, Jamf</p>
     </section>
 
-    <section>
+    <section id="experience">
       <h2>Experience</h2>
       <article class="role">
         <div class="role-line">
           <h3>Systems Administrator · KSP Systems</h3>
-          <span class="date">Feb 2024 — Present</span>
+          <span class="date">Feb 2024 – Present</span>
         </div>
         <p class="role-place">Studio City, CA</p>
         <ul>
-          <li>Own endpoint deployment and configuration across roughly 20 client fleets using Intune, Autopilot, Group Policy, and RMM-driven software distribution for cloud- and domain-joined Windows devices and managed macOS endpoints.</li>
-          <li>Conduct security audits and remediation mapped to CMMC L2, HIPAA, PCI DSS, and ISO 27001, using DISA STIGs and NIST publications as the control baseline.</li>
-          <li>Wrote PowerShell deployment scripts executed in SYSTEM context through RMM to push instrumentation and lab software across engineering test lab workstations, replacing per-machine manual installs, with idempotent detection against Add/Remove inventory.</li>
-          <li>Planned and staged Endpoint DLP across a 130-endpoint environment, onboarding 10 Intune/Entra-joined devices by policy and 120 AD domain-joined devices by GPO, with a phased audit-only to block-with-override to full-block rollout.</li>
-          <li>Lead responder on EDR-escalated intrusions: contained a SYSTEM-level web shell on an isolated production Windows Server 2019 host, and drove adversary-in-the-middle identity compromises to closure.</li>
-          <li>Manage macOS endpoints through Intune and Jamf; maintain open-source Python servers against Microsoft Graph for tenant reporting; author runbooks for every environment change.</li>
+          <li>Maintain Python integrations with Microsoft Graph for automated tenant reporting and administration. Write system overviews, runbooks, and customer-facing procedures for environment changes.</li>
+          <li>Lead identity incident investigations through closure, including adversary-in-the-middle compromises involving unmanaged devices with no Entra ID record.</li>
+          <li>Planned and staged DLP across 130 devices using Intune and Group Policy, from audit-only through block with override to full enforcement. Included classification scanning for on-premises file shares.</li>
+          <li>Assess and remediate client control gaps mapped to CMMC Level 2, HIPAA, PCI DSS, and ISO 27001 using NIST and DISA STIG baselines.</li>
+          <li>Scoped a managed browser migration tied to Microsoft 365 for roughly 300 devices, covering user profiles, settings, and policies for retiring the previous browser.</li>
+          <li>Built a PowerShell deployment that replaced manual workstation installs in an engineering lab, with detection checks so the team could safely rerun it.</li>
         </ul>
       </article>
       <article class="role">
         <div class="role-line">
           <h3>Information Systems Technician · City of Malibu</h3>
-          <span class="date">Oct 2022 — Feb 2024</span>
+          <span class="date">Oct 2022 – Feb 2024</span>
         </div>
         <p class="role-place">Malibu, CA</p>
         <ul>
-          <li>Implemented citywide RMM and EDR platforms and established configuration management and security auditing policy on top of them.</li>
-          <li>Assessed control gaps and led implementations across AD DS, Azure, Intune, EDR, SIEM, Cisco Meraki, DLP, and Windows Server; deployed physical infrastructure across city facilities.</li>
-          <li>Configured and supported Linux-based QLess display boards across City facilities.</li>
+          <li>Assessed control gaps and led implementations involving Active Directory, Azure, Intune, data loss prevention, and security monitoring across city departments.</li>
+          <li>Implemented citywide remote monitoring and endpoint detection platforms and standardized configuration and security auditing.</li>
         </ul>
       </article>
       <article class="role">
         <div class="role-line">
           <h3>Advanced Repair Agent · Geek Squad</h3>
-          <span class="date">Oct 2020 — Oct 2022</span>
+          <span class="date">Oct 2020 – Oct 2022</span>
         </div>
         <p class="role-place">Woodland Hills, CA</p>
         <ul>
-          <li>Hardware and OS-level diagnosis and repair across Windows and macOS at volume; improved first-time fix rate and mentored junior technicians.</li>
+          <li>Diagnosed Windows and macOS issues, improved first-time fix rates, and mentored technicians.</li>
         </ul>
       </article>
     </section>
 
-    <section>
-      <h2>Projects</h2>
-      <p><span class="label">socca.tech / soccaAi.</span> Python and Docker vulnerability intelligence pipeline that ingests newly published CVEs, generates risk assessment, proof of concept, and MITRE and CWE mapping, and feeds the output into Microsoft Sentinel.</p>
-      <p><span class="label">m365mcp,</span> an open-source Microsoft Graph integration server. <span class="label">cloudterraform,</span> a multi-cloud Terraform template library. <span class="label">exo-arcocd,</span> Kubernetes workload delivery through ArgoCD. Public work at github.com/ianrelecker.</p>
+    <section class="resume-projects">
+      <h2>Selected projects</h2>
+      <p><strong><a href="https://github.com/ianrelecker/m365mcp">m365mcp</a></strong> · Local MCP server that uses delegated permissions to access Microsoft Graph.</p>
+      <p><strong><a href="https://github.com/ianrelecker/365watchdog">365watchdog</a></strong> · Docker-based Microsoft 365 sign-in and audit log monitor with email alerts.</p>
     </section>
 
-    <section>
+    <section class="resume-credentials">
       <h2>Education &amp; certifications</h2>
-      <div class="education-line">
-        <p><span class="label">M.S., Information Technology,</span> California Lutheran University</p>
-        <span class="date">Aug 2024</span>
-      </div>
-      <p class="sub">IT management, cybersecurity operations, cloud governance, project management, data analytics, AI/ML. GPA 3.8.</p>
-      <div class="education-line">
-        <p><span class="label">B.S., Computer Science,</span> California Lutheran University</p>
-        <span class="date">Dec 2022</span>
-      </div>
-      <p class="sub">Microsoft Certified: Azure Solutions Architect Expert (AZ-305); Azure Administrator Associate (AZ-104); CompTIA Security+ CE.</p>
+      <p><strong>California Lutheran University</strong> · M.S. Information Technology, Aug 2024 · B.S. Computer Science, Dec 2022</p>
+      <p>Microsoft Certified Azure Solutions Architect Expert · Microsoft Certified Azure Administrator Associate · CompTIA Security+ CE</p>
     </section>
   </main>
   <footer class="site-foot">
