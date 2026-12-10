@@ -201,7 +201,6 @@
       <div class="frontier-foot__grid">
         <div class="frontier-foot__identity">
           <a class="frontier-foot__brand" href="/"><span aria-hidden="true">✦</span> Ian Relecker</a>
-          <a class="frontier-foot__email" href="mailto:ianrelecker@gmail.com">ianrelecker@gmail.com</a>
           <p class="frontier-foot__location">Los Angeles, California</p>
         </div>
         <nav class="frontier-foot__column" aria-label="Explore">
@@ -220,7 +219,7 @@
         <div class="frontier-foot__column frontier-foot__hello">
           <h2>Get in touch</h2>
           <p>Want to talk shop, ask about an app, or share something you’re building?</p>
-          <a class="frontier-foot__cta" href="mailto:ianrelecker@gmail.com">Email Ian <span aria-hidden="true">→</span></a>
+          <a class="frontier-foot__cta" href="/contact">Contact Ian <span aria-hidden="true">→</span></a>
           <a class="frontier-foot__secure" href="/pgpkeys">PGP keys for careful conversations ↗</a>
         </div>
       </div>
@@ -355,7 +354,7 @@
         },
         contact: {
           lines: [
-            "Email is ianrelecker@gmail.com. GitHub and LinkedIn are at the bottom of this page.",
+            "GitHub and LinkedIn are at the bottom of this page.",
             "For careful conversations, grab a PGP key — or Signal, @relecker.01."
           ],
           link: { href: "/pgpkeys", text: "PGP keys" }
@@ -622,7 +621,7 @@
           return { lines: ["Yeah."] };
         }
         if (/^(bye|goodbye|see ya|see you|later|cya|take care)$/.test(q)) {
-          return { lines: ["Later. Email if you need the real one."] };
+          return { lines: ["Later. The contact page has ways to reach me."] };
         }
         if (/^(whoa|woah|wow|damn|wild)$/.test(q)) {
           return { lines: ["Yeah. The interesting days are the bad ones."] };
@@ -712,7 +711,7 @@
         } : {
           lines: [
             "I don't have that one written down.",
-            "Try asking about Dioxide AI, Reflectime, or my Microsoft 365 work. You can also email me at ianrelecker@gmail.com."
+            "Try asking about Dioxide AI, Reflectime, or my Microsoft 365 work."
           ]
         };
 

@@ -69,12 +69,12 @@ window.IAN_FAQ = (function () {
     },
     email: {
       lines: [
-        "ianrelecker@gmail.com. That's the front door."
+        "I don’t publish an email address here. See the contact page for ways to reach me."
       ]
     },
     phone: {
       lines: [
-        "No phone number on the site. Email is ianrelecker@gmail.com. Signal is @relecker.01 if you want something more careful."
+        "No phone number on the site. See the contact page for ways to reach me."
       ]
     },
     signal: {
@@ -106,25 +106,25 @@ window.IAN_FAQ = (function () {
     },
     rate: {
       lines: [
-        "Not something I publish. Email me if it's a real conversation."
+        "Not something I publish. The contact page has ways to reach me."
       ]
     },
     remote: {
       lines: [
         "I'm in Los Angeles. The day job is Studio City.",
-        "If you're asking about an arrangement, that's an email, not a chatbot."
+        "If you're asking about an arrangement, reach out through the contact page."
       ]
     },
     bot: {
       lines: [
         "The answers I wrote are mine. Free text is matched to them here in the page.",
-        "There isn't a model behind this conversation. The real me is ianrelecker@gmail.com."
+        "There isn't a model behind this conversation. The contact page has ways to reach me."
       ]
     },
     helpdesk: {
       lines: [
         "This isn't a helpdesk. I did that stretch at Geek Squad — I'm not taking your laptop over the internet.",
-        "If it's a fleet, a tenant, or an endpoint program, email me."
+        "If it's a fleet, a tenant, or an endpoint program, reach out on LinkedIn."
       ]
     },
     likejob: {
@@ -160,18 +160,18 @@ window.IAN_FAQ = (function () {
     student: {
       lines: [
         "Learn the boring layer — identity, endpoints, what a log actually says. The certifications help. The repair instinct helps more.",
-        "Build something small that you can show. Email me if you want eyes on it."
+        "Build something small that you can show."
       ]
     },
     collab: {
       lines: [
-        "For Microsoft 365 consulting opportunities or client delivery work, email ianrelecker@gmail.com."
+        "For Microsoft 365 consulting or client delivery work, reach out on LinkedIn."
       ]
     },
     hours: {
       lines: [
         "Pacific time. The day job is Studio City hours, plus whenever an endpoint gets weird.",
-        "Email anytime. I don't live in Slack."
+        "LinkedIn is a better place to reach me than Slack."
       ]
     },
     favorite: {
@@ -203,7 +203,7 @@ window.IAN_FAQ = (function () {
     },
     recruiter: {
       lines: [
-        "I'm interested in Microsoft 365 consulting roles with hands-on client delivery. You can reach me at ianrelecker@gmail.com."
+        "I'm interested in Microsoft 365 consulting roles with hands-on client delivery. You can reach me on LinkedIn."
       ],
       link: { href: "/resume", text: "Read the resume" }
     },
@@ -236,7 +236,7 @@ window.IAN_FAQ = (function () {
     },
     private: {
       lines: [
-        "That's not on the site. Email me if it actually matters."
+        "That's not on the site."
       ]
     },
     why: {

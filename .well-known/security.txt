@@ -1,4 +1,4 @@
-Contact: mailto:ian.relecker@icloud.com
+Contact: https://relecker.com/contact
 Encryption: https://relecker.com/pgpkeys.html
 Expires: 2028-10-01T00:00:00.000Z
 Preferred-Languages: en
